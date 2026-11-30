@@ -1,0 +1,11 @@
+{"time": "2026-11-30T01:49:04.252+00:00", "event": "BASELINE_CREATED", "files": 10, "baseline": "/home/kishor/HashGuard/performance_ncxige0t/baseline_10.json", "scan_seconds": 0.000704}
+{"time": "2026-11-30T01:49:04.279+00:00", "event": "NO_CHANGES", "message": "All monitored files match the baseline"}
+{"time": "2026-11-30T01:49:04.280+00:00", "event": "SCAN_SUMMARY", "files_hashed": 10, "created": 0, "modified": 0, "deleted": 0, "unchanged": 10, "errors": 0, "complete": true, "scan_seconds": 0.000335, "total_seconds": 0.000449}
+{"time": "2026-11-30T01:49:04.311+00:00", "event": "NO_CHANGES", "message": "All monitored files match the baseline"}
+{"time": "2026-11-30T01:49:04.311+00:00", "event": "SCAN_SUMMARY", "files_hashed": 10, "created": 0, "modified": 0, "deleted": 0, "unchanged": 10, "errors": 0, "complete": true, "scan_seconds": 0.000326, "total_seconds": 0.000433}
+{"time": "2026-11-30T01:49:04.343+00:00", "event": "NO_CHANGES", "message": "All monitored files match the baseline"}
+{"time": "2026-11-30T01:49:04.343+00:00", "event": "SCAN_SUMMARY", "files_hashed": 10, "created": 0, "modified": 0, "deleted": 0, "unchanged": 10, "errors": 0, "complete": true, "scan_seconds": 0.000332, "total_seconds": 0.000448}
+{"time": "2026-11-30T01:49:04.373+00:00", "event": "NO_CHANGES", "message": "All monitored files match the baseline"}
+{"time": "2026-11-30T01:49:04.374+00:00", "event": "SCAN_SUMMARY", "files_hashed": 10, "created": 0, "modified": 0, "deleted": 0, "unchanged": 10, "errors": 0, "complete": true, "scan_seconds": 0.000324, "total_seconds": 0.000426}
+{"time": "2026-11-30T01:49:04.403+00:00", "event": "NO_CHANGES", "message": "All monitored files match the baseline"}
+{"time": "2026-11-30T01:49:04.403+00:00", "event": "SCAN_SUMMARY", "files_hashed": 10, "created": 0, "modified": 0, "deleted": 0, "unchanged": 10, "errors": 0, "complete": true, "scan_seconds": 0.000315, "total_seconds": 0.000446}
